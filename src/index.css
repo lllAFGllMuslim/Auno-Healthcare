@@ -151,3 +151,18 @@ fieldset{border:0;padding:0;margin:0;min-width:0}legend{padding:0;margin-bottom:
  .header nav a{font-size:32px}
 }
 @keyframes menu-in{from{opacity:0;transform:translateY(-8px)}}
+
+/* desktop specialties: size by viewport height too, so it fits any window, not just fullscreen */
+@media(min-width:901px){
+ .m-wrap{padding-block:clamp(76px,12svh,100px) clamp(16px,4svh,40px)}
+ .m-media{height:100%;max-height:min(640px,100%)}
+ .m-text h2{font-size:clamp(34px,min(6vw,9svh),84px);margin-bottom:clamp(12px,3svh,32px)}
+ .m-list strong{font-size:clamp(18px,min(2.6vw,4.2svh),34px)}
+ .m-list button{padding:clamp(3px,.9svh,9px) 0}
+ .m-list button>span>span{font-size:clamp(13px,1.9svh,15px)}
+ .m-list span em{font-size:clamp(15px,2.2svh,19px)}
+}
+@media(min-width:901px) and (max-height:760px){
+ .m-text h2 br{display:none}
+ .m-list span em{display:none}
+}
